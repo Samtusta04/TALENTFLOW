@@ -11,10 +11,6 @@ async function enableMocking() {
   if (!ENABLE_MSW) {
     return Promise.resolve();
   }
-  
-  if (import.meta.env.MODE !== 'development') {
-    return Promise.resolve();
-  }
 
   try {
     const { worker } = await import('./mock/browser');
@@ -27,6 +23,7 @@ async function enableMocking() {
   }
 }
 
+// Start MSW before rendering the app
 enableMocking().then(() => {
   createRoot(document.getElementById('root')!).render(
     <StrictMode>
