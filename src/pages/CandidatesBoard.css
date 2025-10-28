@@ -1,0 +1,40 @@
+.candidates-board {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.candidates-board-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.candidates-board-header h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.kanban-board {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+  overflow-x: auto;
+}
+
+.kanban-column {
+  min-width: 280px;
+  background-color: #f8fafc;
+  padding: 1rem;
+  border-radius: 0.75rem;
+}
+
+.kanban-column-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e2e8f0;
+}
